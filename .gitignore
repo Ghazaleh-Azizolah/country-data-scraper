@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
+
+# Database file
+countries.db
+
+# IDE settings
+.vscode/
+.idea/
